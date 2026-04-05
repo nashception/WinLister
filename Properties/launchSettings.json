@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WinLister (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "WinLister (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
